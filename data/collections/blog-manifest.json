@@ -1,0 +1,128 @@
+{
+  "postTypeSlug": "blog",
+  "routePrefix": "/blog",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-11T00:13:18.906Z",
+  "posts": [
+    {
+      "id": "f19dd167-0192-4125-a07a-b84e01e52fc9",
+      "title": "How to Choose Landscape Design Services?",
+      "slug": "how-to-choose-landscape-design-services",
+      "url": "/blog/how-to-choose-landscape-design-services",
+      "categorySlug": "flagstone-patios",
+      "categoryName": "Flagstone Patios",
+      "tags": [],
+      "excerpt": "Learning how to choose landscape design services helps Front Range homeowners hire qualified designers and avoid costly installation mistakes.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T00:10:42.995Z"
+    },
+    {
+      "id": "c3ce8cfd-0458-4551-82a1-c71b234143ae",
+      "title": "Landscape Design Cost Breakdown",
+      "slug": "landscape-design-cost-breakdown",
+      "url": "/blog/landscape-design-cost-breakdown",
+      "categorySlug": "front-range-xeriscape",
+      "categoryName": "Front Range Xeriscape",
+      "tags": [],
+      "excerpt": "A clear landscape design cost breakdown shows where design fees, hardscape materials, planting, irrigation, and labor dollars actually go.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T00:11:01.475Z"
+    },
+    {
+      "id": "eccce535-dcb8-4bc9-b37a-162284a3bd23",
+      "title": "Landscape Design vs Standard Landscape",
+      "slug": "landscape-design-vs-standard-landscape",
+      "url": "/blog/landscape-design-vs-standard-landscape",
+      "categorySlug": "retaining-walls",
+      "categoryName": "Retaining Walls",
+      "tags": [],
+      "excerpt": "Landscape design vs standard landscape comes down to planning, structure, and long-term value for Front Range homeowners weighing both options.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T00:10:54.168Z"
+    },
+    {
+      "id": "d6f88cd3-d2b0-41b5-bbbf-0e5ef61d41af",
+      "title": "How to Prepare for Landscape Design?",
+      "slug": "how-to-prepare-for-landscape-design",
+      "url": "/blog/how-to-prepare-for-landscape-design",
+      "categorySlug": "residential-outdoor",
+      "categoryName": "Residential Outdoor",
+      "tags": [],
+      "excerpt": "Learning how to prepare for landscape design helps Front Range homeowners clarify goals, document site conditions, and set a realistic budget before.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T00:11:04.221Z"
+    },
+    {
+      "id": "1c726ea4-146d-45cf-8fe4-827b92b106fb",
+      "title": "5 Signs You Need Landscape Design",
+      "slug": "5-signs-you-need-landscape-design",
+      "url": "/blog/5-signs-you-need-landscape-design",
+      "categorySlug": "flagstone-patios",
+      "categoryName": "Flagstone Patios",
+      "tags": [],
+      "excerpt": "These 5 signs you need landscape design reveal when piecemeal fixes are failing your Front Range yard and a cohesive plan is the smarter investment.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T00:11:10.819Z"
+    },
+    {
+      "id": "0ea5da96-ebbe-4175-9c67-87cb757031a8",
+      "title": "How Long Does Landscape Design Take?",
+      "slug": "how-long-does-landscape-design-take",
+      "url": "/blog/how-long-does-landscape-design-take",
+      "categorySlug": "residential-outdoor",
+      "categoryName": "Residential Outdoor",
+      "tags": [],
+      "excerpt": "A full residential landscape design typically takes two to eight weeks to plan and one to three weeks to build, depending on scope and permits.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T00:11:03.406Z"
+    },
+    {
+      "id": "0530a873-d276-4a62-a6eb-ad68d8dabd98",
+      "title": "7 Maintenance Mistakes in Landscape Design",
+      "slug": "7-maintenance-mistakes-in-landscape-design",
+      "url": "/blog/7-maintenance-mistakes-in-landscape-design",
+      "categorySlug": "retaining-walls",
+      "categoryName": "Retaining Walls",
+      "tags": [],
+      "excerpt": "Seven common maintenance mistakes in landscape design can shorten the life of patios, retaining walls, and xeriscape beds across Front Range properties.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T00:11:09.754Z"
+    },
+    {
+      "id": "20d5b28c-b47d-4933-a3d6-0ecbf4a58849",
+      "title": "What Affects Landscape Design Pricing?",
+      "slug": "what-affects-landscape-design-pricing",
+      "url": "/blog/what-affects-landscape-design-pricing",
+      "categorySlug": "front-range-xeriscape",
+      "categoryName": "Front Range Xeriscape",
+      "tags": [],
+      "excerpt": "Landscape design pricing depends on materials, site conditions, project scope, and labor, so understanding each factor helps Front Range homeowners budget.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T00:11:33.581Z"
+    },
+    {
+      "id": "12357ca4-82a5-406f-8b68-df7e86ded3a5",
+      "title": "How to Maintain Landscape Design Results?",
+      "slug": "how-to-maintain-landscape-design-results",
+      "url": "/blog/how-to-maintain-landscape-design-results",
+      "categorySlug": "flagstone-patios",
+      "categoryName": "Flagstone Patios",
+      "tags": [],
+      "excerpt": "Consistent seasonal upkeep keeps your landscape design investment healthy, from drip irrigation checks to flagstone patio cleaning each year.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T00:11:21.633Z"
+    },
+    {
+      "id": "2b90815f-1fcc-4690-8d2d-75009e4c9cb4",
+      "title": "Landscape Design Planning in Boulder",
+      "slug": "landscape-design-planning-in-boulder",
+      "url": "/blog/landscape-design-planning-in-boulder",
+      "categorySlug": "retaining-walls",
+      "categoryName": "Retaining Walls",
+      "tags": [],
+      "excerpt": "Landscape design planning in Boulder works best when homeowners account for climate, soil, drainage, and hardscape needs before any installation begins.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T00:11:16.950Z"
+    }
+  ]
+}

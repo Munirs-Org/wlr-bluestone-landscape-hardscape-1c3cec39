@@ -1,0 +1,281 @@
+{
+  "id": "047201c0-ace5-482c-b2ee-221a38a6f51d",
+  "title": "Louisville, CO",
+  "slug": "louisville-co",
+  "primaryKeyword": "landscape design in louisville",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Request a Design Consultation in Louisville",
+      "buttonLink": "/contact?service=Landscape%20Design%20in%20Louisville",
+      "buttonText": "Request a Design Consultation",
+      "description": "Ready to transform your Louisville yard with flagstone, xeriscape, and lighting built for the Front Range? Schedule your on-site consultation with Bluestone Landscape & Hardscape today."
+    },
+    "faqs": [
+      {
+        "answer": "Costs vary widely by scope. A xeriscape planting and drip irrigation conversion may start in the low thousands, while a full flagstone patio with retaining wall and lighting runs higher. Every consultation ends with a written, itemized proposal so there are no surprises.",
+        "question": "What does landscape design in Louisville typically cost?"
+      },
+      {
+        "answer": "Late winter and early spring are ideal for securing priority installation slots. Hardscape can often be installed outside peak season, while planting is best scheduled for spring or early fall to give roots time to establish.",
+        "question": "When is the best time to start a landscape project in Louisville?"
+      },
+      {
+        "answer": "Not with a well-designed plan. Modern xeriscape uses layered, drought-adapted perennials, grasses, and shrubs for four-season color and texture, paired with hardscape and lighting. It looks intentional and lush while using a fraction of the water of traditional turf.",
+        "question": "Will xeriscape make my yard look sparse or rocky?"
+      },
+      {
+        "answer": "Yes. Drainage mapping and grading corrections are built into every Louisville design we produce, since slope, clay soils, and snowmelt runoff are central to how a Front Range yard performs long term.",
+        "question": "Do you handle drainage and grading issues as part of the design?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Landscape%20Design%20in%20Louisville",
+      "ctaText": "Request a Design Consultation",
+      "headline": "Landscape Design in Louisville",
+      "subheadline": "Custom flagstone patios, retaining walls, and xeriscape planting built for Louisville's Front Range climate. Bluestone Landscape & Hardscape designs outdoor spaces that hold up to altitude, sun, and seasons."
+    },
+    "slots": {
+      "internalLinkContact": "/contact",
+      "internalLinkLafayette": "/service-areas/lafayette-co",
+      "internalLinkServiceAreas": "/service-areas"
+    },
+    "excerpt": "Custom flagstone patios, retaining walls, and xeriscape planting built for Louisville's Front Range climate. Bluestone Landscape & Hardscape designs outdoor spa",
+    "process": {
+      "steps": [
+        {
+          "title": "On-Site Consultation",
+          "stepNumber": 1,
+          "description": "We walk your Louisville property together, assessing drainage, soil, sun patterns, and how you want to use the space. You share goals; we share honest feasibility and budget guidance."
+        },
+        {
+          "title": "Design & Proposal",
+          "stepNumber": 2,
+          "description": "You receive a detailed landscape design with material selections, planting plans, irrigation zoning, and a firm installation timeline and investment breakdown."
+        },
+        {
+          "title": "Installation & Walkthrough",
+          "stepNumber": 3,
+          "description": "Our in-house crew builds your patio, walls, planting beds, and lighting, then we walk the finished project with you and deliver a season-by-season care plan."
+        }
+      ],
+      "headline": "Our Louisville Design & Build Process"
+    },
+    "features": [
+      {
+        "title": "Design-First Process",
+        "description": "Every Louisville project begins with a full site assessment of drainage, soil, and sun exposure before a single stone is set, so the finished landscape performs as a system."
+      },
+      {
+        "title": "Water-Wise Xeriscape Expertise",
+        "description": "Drought-adapted planting palettes and zoned drip irrigation built specifically for Front Range conditions and Louisville watering restrictions."
+      },
+      {
+        "title": "Hardscape Built for Altitude",
+        "description": "Flagstone patios and segmental retaining walls engineered to withstand freeze-thaw cycles, hail, and intense high-altitude sun year after year."
+      }
+    ],
+    "overview": [
+      "Louisville homeowners face a distinct set of outdoor living challenges: intense high-altitude sun, clay-heavy soils, hail exposure, and watering restrictions that make traditional turf-heavy yards costly to maintain. Landscape design in Louisville starts with understanding these conditions, then building a plan around them rather than fighting them.",
+      "Bluestone Landscape & Hardscape approaches every Louisville property with a design-first methodology. We map drainage, sun exposure, and soil composition before recommending flagstone patios, retaining walls, xeriscape planting beds, drip irrigation, or outdoor lighting, so each element works together as one cohesive system.",
+      "The result is a measurable upgrade in how your yard performs and looks: reduced water use, improved drainage control, expanded usable living space, and landscape lighting that extends evening enjoyment well past sunset. Every installation is built to Front Range standards and backed by our commitment to dependable, verified care."
+    ],
+    "sections": [
+      {
+        "id": "context",
+        "stats": [
+          {
+            "label": "Louisville elevation shaping plant and material choices",
+            "value": "5,400 ft"
+          },
+          {
+            "label": "Typical irrigation reduction with xeriscape conversion",
+            "value": "60%+"
+          }
+        ],
+        "bullets": [
+          "High-altitude UV and hail exposure require durable hardscape materials",
+          "Clay soils demand careful grading and drainage planning",
+          "Xeriscape planting cuts outdoor water use dramatically",
+          "Local knowledge of Louisville soil and microclimate conditions"
+        ],
+        "eyebrow": "Local Context",
+        "heading": "Why Landscape Design in Louisville Demands a Local Approach",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Louisville sits at roughly 5,400 feet along the Front Range, where freeze-thaw cycles, hail, and semi-arid conditions punish generic landscaping. Sod lawns struggle through summer watering restrictions, and poorly graded yards channel snowmelt and storm runoff toward foundations. Landscape design in Louisville has to account for all of it from day one.",
+          "Our team starts every Louisville project with a site assessment: soil percolation testing, drainage mapping, and sun-shade analysis across seasons. That baseline lets us specify the right hardscape materials, plant palettes, and irrigation zones for your exact lot, whether you're in a newer development near the 96th Street corridor or an established neighborhood with mature tree canopy."
+        ]
+      },
+      {
+        "id": "scope",
+        "table": {
+          "rows": [
+            [
+              "Flagstone Patio",
+              "Outdoor dining and entertaining areas",
+              "1–2 weeks"
+            ],
+            [
+              "Retaining Wall",
+              "Sloped lots and erosion control",
+              "3–7 days"
+            ],
+            [
+              "Xeriscape Planting",
+              "Water-wise yard conversion",
+              "3–5 days"
+            ],
+            [
+              "Drip Irrigation + Lighting",
+              "Efficiency and evening usability",
+              "2–4 days"
+            ]
+          ],
+          "headers": [
+            "Service",
+            "Best For",
+            "Typical Timeline"
+          ]
+        },
+        "bullets": [
+          "Flagstone patio and walkway design and installation",
+          "Segmental retaining walls for slopes and erosion control",
+          "Native and drought-adapted xeriscape planting plans",
+          "Drip irrigation zones and low-voltage outdoor lighting"
+        ],
+        "eyebrow": "Scope & Execution",
+        "heading": "What Our Louisville Landscape Design Services Include",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Our residential design and installation work covers the full outdoor living envelope. Flagstone patios and walkways create durable gathering spaces that handle freeze-thaw without heaving. Segmental retaining walls solve slope and grade challenges, reclaiming usable yard space while managing erosion on sloped Louisville lots.",
+          "Xeriscape planting beds paired with zoned drip irrigation deliver color and texture with a fraction of the water demand of turf. Low-voltage outdoor lighting ties it together, extending usability into the evening and adding security along paths, steps, and patios. Every element is designed as a system, installed by our own crew, and documented for future maintenance."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "Outdoor water savings from xeriscape + drip irrigation",
+            "value": "50–60%"
+          },
+          {
+            "label": "Projects walked through with the homeowner at completion",
+            "value": "100%"
+          }
+        ],
+        "bullets": [
+          "Lower summer water bills through drip irrigation and xeriscape",
+          "Resolved drainage and erosion issues on sloped lots",
+          "Expanded usable outdoor living square footage",
+          "Documented care plan for long-term landscape health"
+        ],
+        "eyebrow": "Deliverables",
+        "heading": "Measurable Results From a Well-Designed Louisville Yard",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "A thoughtfully designed landscape pays you back in concrete ways. Xeriscape conversions typically cut outdoor irrigation demand by more than half, which shows up directly on summer water bills. Properly built retaining walls and regraded drainage eliminate the standing water and foundation stress that plague many Front Range properties.",
+          "Hardscape additions change how you live in your home. A flagstone patio effectively adds a low-maintenance outdoor room, while layered lighting design makes the space usable on summer evenings and safer on icy winter walkways. We walk every finished project with the homeowner and provide a care plan so the investment holds its value."
+        ]
+      },
+      {
+        "id": "scheduling",
+        "bullets": [
+          "On-site consultations typically available within 1–2 weeks",
+          "Book in late winter for priority spring installation slots",
+          "Firm installation windows in every written proposal",
+          "Direct crew communication from start to final walkthrough"
+        ],
+        "eyebrow": "Scheduling",
+        "heading": "How Scheduling Works for Louisville Projects",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "We schedule Louisville design consultations at your convenience, typically within one to two weeks of your request. Spring and early summer fill fastest, so homeowners planning patio or retaining wall work benefit from booking in late winter. Consultations include an on-site walkthrough, measurements, and a candid conversation about budget and priorities.",
+          "After the consultation, you receive a detailed design proposal with material selections, phasing options, and a firm installation window. Most residential projects are completed in one to three weeks depending on scope, and we keep you updated at every stage from demolition to final walkthrough."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Boulder, CO",
+      "Louisville, CO",
+      "Lafayette, CO",
+      "Longmont, CO"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Landscape Design in Louisville",
+    "firstH2": "Explore Landscape Design In Louisville",
+    "schemas": [
+      {
+        "url": "https://wlr-bluestone-landscape-hardscape-1c3cec39.vercel.app/service-areas/louisville-co",
+        "name": "Landscape Design in Louisville",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Bluestone Landscape & Hardscape",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover landscape design in louisville with Bluestone Landscape & Hardscape. Delivering dependable quality and verified care in Boulder. Call us now.",
+        "serviceType": "landscape design in louisville"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What does landscape design in Louisville typically cost?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Costs vary widely by scope. A xeriscape planting and drip irrigation conversion may start in the low thousands, while a full flagstone patio with retaining wall and lighting runs higher. Every consultation ends with a written, itemized proposal so there are no surprises.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "When is the best time to start a landscape project in Louisville?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Late winter and early spring are ideal for securing priority installation slots. Hardscape can often be installed outside peak season, while planting is best scheduled for spring or early fall to give roots time to establish.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Will xeriscape make my yard look sparse or rocky?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Not with a well-designed plan. Modern xeriscape uses layered, drought-adapted perennials, grasses, and shrubs for four-season color and texture, paired with hardscape and lighting. It looks intentional and lush while using a fraction of the water of traditional turf.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you handle drainage and grading issues as part of the design?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Drainage mapping and grading corrections are built into every Louisville design we produce, since slope, clay soils, and snowmelt runoff are central to how a Front Range yard performs long term.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-bluestone-landscape-hardscape-1c3cec39.vercel.app",
+        "name": "Bluestone Landscape & Hardscape",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover landscape design in louisville with Bluestone Landscape & Hardscape. Delivering dependable quality and verified care in Boulder. Call us now."
+      }
+    ],
+    "metaTitle": "Bluestone | Landscape Design In Louisville (Guide) |...",
+    "keywordDensity": 1.6,
+    "primaryKeyword": "landscape design in louisville",
+    "metaDescription": "Discover landscape design in louisville with Bluestone Landscape & Hardscape. Delivering dependable quality and verified care in Boulder. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-11T00:10:50.859Z"
+}

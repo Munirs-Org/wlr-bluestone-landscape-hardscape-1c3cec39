@@ -1,0 +1,284 @@
+{
+  "id": "0fad24fd-ee8e-42d3-a4ca-a6f53220dd8e",
+  "title": "Longmont, CO",
+  "slug": "longmont-co",
+  "primaryKeyword": "landscape design in longmont",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Request a Design Consultation in Longmont",
+      "buttonLink": "/contact?service=Landscape%20Design%20in%20Longmont",
+      "buttonText": "Request a Design Consultation",
+      "description": "Ready to transform your Longmont yard with a flagstone patio, retaining wall, or water-smart xeriscape? Schedule a consultation with Bluestone Landscape & Hardscape and get a design built for the Front Range."
+    },
+    "faqs": [
+      {
+        "answer": "A complete design covers hardscape layout (patios, walkways, retaining walls), planting plans, irrigation zoning, and lighting. We tailor each element to your lot's grade, soil, and sun exposure, then provide an itemized proposal before any construction begins.",
+        "question": "What does landscape design in Longmont typically include?"
+      },
+      {
+        "answer": "Yes. Longmont's climate and seasonal watering restrictions make xeriscape planting with drip irrigation one of the smartest investments available. Well-designed xeriscape beds stay colorful through summer while dramatically cutting outdoor water use and weekly maintenance.",
+        "question": "Is xeriscape a good fit for Longmont yards?"
+      },
+      {
+        "answer": "Start design in late winter or early spring so installation can begin as soon as conditions allow. Hardscape is best built in the warm months, while fall is excellent for planting and lighting so everything establishes before winter.",
+        "question": "When is the best time to start a landscape project in Longmont?"
+      },
+      {
+        "answer": "Yes. Bluestone Landscape & Hardscape serves communities across the Front Range, including Boulder. Visit our service areas page or contact us to confirm coverage for your address.",
+        "question": "Do you serve areas outside Longmont?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Landscape%20Design%20in%20Longmont",
+      "ctaText": "Request a Design Consultation",
+      "headline": "Landscape Design in Longmont",
+      "subheadline": "Bluestone Landscape & Hardscape brings custom flagstone patios, retaining walls, and xeriscape planting to Longmont homes. Thoughtful design, durable builds, and Front Range know-how in every project."
+    },
+    "slots": {
+      "internal_links": "<a href=\"/service-areas\">all Bluestone service areas</a>, <a href=\"/contact\">contact our team</a>, and our <a href=\"/service-areas/boulder-co\">Boulder, CO service area page</a>"
+    },
+    "excerpt": "Bluestone Landscape & Hardscape brings custom flagstone patios, retaining walls, and xeriscape planting to Longmont homes. Thoughtful design, durable builds, an",
+    "process": {
+      "steps": [
+        {
+          "title": "On-Site Consultation",
+          "stepNumber": 1,
+          "description": "We visit your Longmont property to assess grades, drainage, sun exposure, and soil, then discuss how you want to use the space and what budget range fits."
+        },
+        {
+          "title": "Design and Proposal",
+          "stepNumber": 2,
+          "description": "You receive a measured landscape design with material selections, an itemized fixed-scope proposal, and a construction timeline you can plan around."
+        },
+        {
+          "title": "Installation and Walkthrough",
+          "stepNumber": 3,
+          "description": "Our crew builds the hardscape, planting, irrigation, and lighting systems, then walks the finished property with you to tune irrigation and review care."
+        }
+      ],
+      "headline": "How Your Longmont Landscape Project Works"
+    },
+    "features": [
+      {
+        "title": "Front Range Native Design",
+        "description": "Every plan is engineered for Longmont's clay soils, freeze-thaw cycles, and high-altitude sun, so hardscape stays level and plantings thrive year after year."
+      },
+      {
+        "title": "Water-Smart Xeriscape",
+        "description": "Drought-tolerant planting beds paired with drip irrigation cut outdoor water use and stay vibrant through Longmont's summer watering restrictions."
+      },
+      {
+        "title": "Stone Craftsmanship",
+        "description": "Flagstone patios and retaining walls are built on properly compacted bases with engineered drainage, delivering hardscape that lasts decades."
+      }
+    ],
+    "overview": [
+      "Longmont homeowners face a unique set of outdoor living challenges: heavy clay soils, hail-prone summers, watering restrictions, and wide seasonal temperature swings. Our landscape design in Longmont starts with a full site assessment, mapping drainage, sun exposure, and existing grades so every patio, wall, and planting bed is built to perform for decades, not just one season.",
+      "Bluestone Landscape & Hardscape designs and installs complete residential landscapes, including flagstone patios, segmental retaining walls, xeriscape planting, drip irrigation, and low-voltage outdoor lighting. Each project follows a documented design-to-installation workflow with clear budgets, material samples, and a defined construction schedule so you always know what happens next.",
+      "The result is measurable: reduced water use through drought-tolerant xeriscape beds, expanded usable square footage with functional hardscape, and year-round curb appeal from layered planting and lighting. Longmont clients typically see their yards become the most-used rooms of the home, with far less weekly maintenance than traditional turf-heavy landscapes."
+    ],
+    "sections": [
+      {
+        "id": "longmont-context",
+        "stats": [
+          {
+            "label": "Elevation-specific design considerations",
+            "value": "5,000+ ft"
+          },
+          {
+            "label": "Hardiness zone for plant selection",
+            "value": "Zone 5b"
+          }
+        ],
+        "bullets": [
+          "Designs engineered for freeze-thaw and expansive clay soils",
+          "Plant palettes selected for zone 5b and Longmont watering schedules",
+          "Drainage and grading planned before any hardscape is set",
+          "Materials chosen for hail and high-UV durability"
+        ],
+        "eyebrow": "Local Context",
+        "heading": "Why Landscape Design in Longmont Demands Local Expertise",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Longmont sits at roughly 5,000 feet on the Front Range, where freeze-thaw cycles, expansive clay soils, and intense high-altitude sun stress both plants and hardscape. Generic landscape plans imported from milder climates routinely fail here: patios heave, walls lean, and thirsty turf browns under summer watering rules. Landscape design in Longmont has to account for these conditions from day one.",
+          "Our team designs specifically for St. Vrain Valley conditions. We specify properly compacted aggregate bases under all hardscape, engineer retaining walls for local soil pressures, and select plant palettes proven in USDA zone 5b. That local fluency is the difference between a landscape that looks good on install day and one that still performs ten years later."
+        ]
+      },
+      {
+        "id": "services",
+        "table": {
+          "rows": [
+            [
+              "Flagstone patio",
+              "Outdoor living and dining space",
+              "Natural stone handles hail and UV exposure"
+            ],
+            [
+              "Retaining wall",
+              "Terracing slopes, leveling yards",
+              "Engineered for clay soil pressure"
+            ],
+            [
+              "Xeriscape planting",
+              "Low-water, high-color beds",
+              "Cuts water use under summer restrictions"
+            ],
+            [
+              "Drip irrigation",
+              "Targeted root-zone watering",
+              "Reduces waste and evaporation at altitude"
+            ],
+            [
+              "Outdoor lighting",
+              "Evening usability and safety",
+              "Extends patio season into fall"
+            ]
+          ],
+          "headers": [
+            "Service",
+            "Typical Purpose",
+            "Longmont Benefit"
+          ]
+        },
+        "bullets": [
+          "Flagstone patios, walkways, and stone steps",
+          "Segmental retaining walls with engineered drainage",
+          "Xeriscape planting and drip irrigation conversion",
+          "Low-voltage outdoor lighting design and installation"
+        ],
+        "eyebrow": "Scope of Work",
+        "heading": "Hardscape and Xeriscape Services We Deliver in Longmont",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Every Longmont project is built around a cohesive master plan. Flagstone patios and walkways are set on compacted bases with polymeric jointing for stability; retaining walls are built with engineered drainage rock and geogrid where grade changes demand it. Together these elements turn sloped or underused yards into flat, functional outdoor living space.",
+          "On the softscape side, we design xeriscape planting beds that cut irrigation demand dramatically, paired with drip irrigation zones that deliver water precisely to root zones. Low-voltage outdoor lighting extends usability into the evening and highlights stone textures and plant forms. Each system is installed to integrate with the others, not as disconnected add-ons."
+        ]
+      },
+      {
+        "id": "process-outcomes",
+        "stats": [
+          {
+            "label": "Consultation, design, installation",
+            "value": "3 steps"
+          },
+          {
+            "label": "Projects reviewed with owner at completion",
+            "value": "100%"
+          }
+        ],
+        "bullets": [
+          "Fixed-scope proposals with itemized materials",
+          "Dedicated installation crews, no subcontracted surprises",
+          "Post-install walkthrough and irrigation tuning",
+          "Designs that reduce long-term maintenance hours"
+        ],
+        "eyebrow": "Results",
+        "heading": "What Longmont Homeowners Can Expect From the Build",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "Projects in Longmont follow a transparent sequence: on-site consultation, measured design concepts, a fixed-scope proposal, then scheduled installation with a dedicated crew. Homeowners receive material samples before anything is ordered and a written timeline before crews arrive, so there are no surprises mid-build.",
+          "After installation, we walk the property together, tune irrigation zones, and review simple care routines for stone and plantings. Most xeriscape conversions in the Longmont area meaningfully reduce outdoor water demand, and properly built hardscape eliminates recurring repair cycles that plague DIY or out-of-area installs."
+        ]
+      },
+      {
+        "id": "scheduling",
+        "bullets": [
+          "Consultations usually scheduled within 1–2 weeks",
+          "Spring and fall are prime windows for planting",
+          "Hardscape builds run spring through early fall",
+          "Design-first approach protects your construction window"
+        ],
+        "eyebrow": "Scheduling",
+        "heading": "Booking Landscape Design Work in Longmont",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Longmont projects are scheduled seasonally, with design work best started in late winter or early spring so construction can begin as soon as ground conditions allow. Hardscape installs run through the warm months, while fall is ideal for planting and lighting projects that establish roots before winter.",
+          "Consultations are typically available within one to two weeks, and design packages are delivered with clear timelines so you can plan around the season. If you are comparing service areas, our Boulder County coverage and broader service area pages outline where else Bluestone Landscape & Hardscape works."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Boulder, CO",
+      "Louisville, CO",
+      "Lafayette, CO",
+      "Longmont, CO"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Landscape Design in Longmont",
+    "firstH2": "Explore Landscape Design In Longmont",
+    "schemas": [
+      {
+        "url": "https://wlr-bluestone-landscape-hardscape-1c3cec39.vercel.app/service-areas/longmont-co",
+        "name": "Landscape Design in Longmont",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Bluestone Landscape & Hardscape",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover landscape design in longmont with Bluestone Landscape & Hardscape. Delivering dependable quality and verified care in Boulder. Call us now.",
+        "serviceType": "landscape design in longmont"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What does landscape design in Longmont typically include?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "A complete design covers hardscape layout (patios, walkways, retaining walls), planting plans, irrigation zoning, and lighting. We tailor each element to your lot's grade, soil, and sun exposure, then provide an itemized proposal before any construction begins.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Is xeriscape a good fit for Longmont yards?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Longmont's climate and seasonal watering restrictions make xeriscape planting with drip irrigation one of the smartest investments available. Well-designed xeriscape beds stay colorful through summer while dramatically cutting outdoor water use and weekly maintenance.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "When is the best time to start a landscape project in Longmont?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Start design in late winter or early spring so installation can begin as soon as conditions allow. Hardscape is best built in the warm months, while fall is excellent for planting and lighting so everything establishes before winter.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you serve areas outside Longmont?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Bluestone Landscape & Hardscape serves communities across the Front Range, including Boulder. Visit our service areas page or contact us to confirm coverage for your address.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-bluestone-landscape-hardscape-1c3cec39.vercel.app",
+        "name": "Bluestone Landscape & Hardscape",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover landscape design in longmont with Bluestone Landscape & Hardscape. Delivering dependable quality and verified care in Boulder. Call us now."
+      }
+    ],
+    "metaTitle": "Landscape Design In Longmont by Bluestone - Center |...",
+    "keywordDensity": 1.6,
+    "primaryKeyword": "landscape design in longmont",
+    "metaDescription": "Discover landscape design in longmont with Bluestone Landscape & Hardscape. Delivering dependable quality and verified care in Boulder. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-11T00:11:03.505Z"
+}

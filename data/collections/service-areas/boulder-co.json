@@ -1,0 +1,175 @@
+{
+  "id": "880e8e07-dc36-4d13-91b1-0fc5652f8279",
+  "title": "Boulder, CO",
+  "slug": "boulder-co",
+  "primaryKeyword": "landscape design in boulder",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready to Schedule Landscape Design in Boulder?",
+      "buttonLink": "/contact?service=Landscape%20Design%20in%20Boulder",
+      "buttonText": "Request a Quote",
+      "description": "Request a tailored estimate from Bluestone Landscape & Hardscape or reach out directly with your questions."
+    },
+    "faqs": [
+      {
+        "answer": "Our landscape design in boulder service covers initial inspection, clear scope confirmation, precision execution, and a final walkthrough so you know exactly what to expect before work begins.",
+        "question": "What is included in landscape design in boulder from Bluestone Landscape & Hardscape?"
+      },
+      {
+        "answer": "Use the Request Quote button on this page or reach out via our contact form to share your details and preferred timing.",
+        "question": "How do I request a quote or schedule landscape design in boulder?"
+      },
+      {
+        "answer": "Bluestone Landscape & Hardscape provides landscape design in boulder across Boulder, CO, Louisville, CO, Lafayette, CO, Longmont, CO. Contact our team to confirm appointment availability in your area.",
+        "question": "Which areas does Bluestone Landscape & Hardscape serve for landscape design in boulder?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Landscape%20Design%20in%20Boulder",
+      "ctaText": "Request Boulder Quote",
+      "headline": "Landscape Design in Boulder",
+      "subheadline": "Dedicated landscape design in boulder in Boulder from Bluestone Landscape & Hardscape. Request a clear estimate or speak directly with our team."
+    },
+    "slots": {},
+    "excerpt": "Bluestone Landscape & Hardscape provides dedicated Landscape Design and Hardscaping — Residential landscape design and installation: flagstone patios, retaining",
+    "process": {
+      "steps": [
+        {
+          "title": "Consultation & Scope Review",
+          "stepNumber": 1,
+          "description": "Share your goals for landscape design in boulder by phone or quote form so Bluestone Landscape & Hardscape can recommend the exact right scope and timeline."
+        },
+        {
+          "title": "Precision Execution",
+          "stepNumber": 2,
+          "description": "Our specialists complete every stage of landscape design in boulder using proven methods, clean preparation, and verified quality checks."
+        },
+        {
+          "title": "Final Walkthrough & Follow-Through",
+          "stepNumber": 3,
+          "description": "Review the finished results together with care recommendations and direct ongoing support from Bluestone Landscape & Hardscape."
+        }
+      ],
+      "headline": "How Our Landscape Design in Boulder Process Works"
+    },
+    "features": [
+      {
+        "title": "Landscape Design in Boulder Scope & Craft",
+        "description": "Tailored landscape design in boulder delivered by Bluestone Landscape & Hardscape for Boulder."
+      },
+      {
+        "title": "Clear Standards & Expectations",
+        "description": "Transparent scope review, careful preparation, and verified quality checks on every landscape design in boulder engagement."
+      },
+      {
+        "title": "Direct Scheduling & Support",
+        "description": "Reach out to confirm availability, timing, and answers specific to landscape design in boulder."
+      }
+    ],
+    "overview": [
+      "Bluestone Landscape & Hardscape provides dedicated Landscape Design and Hardscaping — Residential landscape design and installation: flagstone patios, retaining walls, xeriscape planting, drip irrigation and outdoor lighting for Front Range homes. for clients in Boulder. Every appointment begins with a clear assessment, straightforward scope recommendations, and transparent scheduling.",
+      "Whether you need routine care or specialized landscape design in boulder support in Boulder, our team delivers consistent craftsmanship backed by direct communication from consultation through completion."
+    ],
+    "sections": [
+      {
+        "id": "context",
+        "eyebrow": "Service Area Context",
+        "heading": "Landscape design in boulder what to expect",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Bluestone Landscape & Hardscape provides dedicated Landscape Design and Hardscaping — Residential landscape design and installation: flagstone patios, retaining walls, xeriscape planting, drip irrigation and outdoor lighting for Front Range homes. for clients in Boulder. Every appointment begins with a clear assessment, straightforward scope recommendations, and transparent scheduling.",
+          "Whether you need routine care or specialized landscape design in boulder support in Boulder, our team delivers consistent craftsmanship backed by direct communication from consultation through completion."
+        ]
+      },
+      {
+        "id": "key-dimensions",
+        "bullets": [
+          "Landscape Design in Boulder Baseline: Structured discovery and verification anchored to Bluestone Landscape & Hardscape standards.",
+          "Execution Discipline: Clear milestones and transparent review gates from kickoff through handoff.",
+          "Measurable Impact: Concrete metrics and ongoing visibility after launch."
+        ],
+        "eyebrow": "Key Scope",
+        "heading": "Landscape Design in Boulder Breakdown & Deliverables",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Every landscape design in boulder engagement with Bluestone Landscape & Hardscape aligns technical execution, measurable controls, and clear documentation around your goals."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Boulder, CO",
+      "Louisville, CO",
+      "Lafayette, CO",
+      "Longmont, CO"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Landscape Design in Boulder",
+    "firstH2": "Landscape design in boulder what to expect",
+    "schemas": [
+      {
+        "url": "https://wlr-bluestone-landscape-hardscape-1c3cec39.vercel.app/service-areas/boulder-co",
+        "name": "Landscape Design in Boulder",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Bluestone Landscape & Hardscape",
+          "@type": "LocalBusiness"
+        },
+        "description": "Landscape design in boulder: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today.",
+        "serviceType": "landscape design in boulder"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What is included in landscape design in boulder from Bluestone Landscape & Hardscape?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Our landscape design in boulder service covers initial inspection, clear scope confirmation, precision execution, and a final walkthrough so you know exactly what to expect before work begins.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I request a quote or schedule landscape design in boulder?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Use the Request Quote button on this page or reach out via our contact form to share your details and preferred timing.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Which areas does Bluestone Landscape & Hardscape serve for landscape design in boulder?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Bluestone Landscape & Hardscape provides landscape design in boulder across Boulder, CO, Louisville, CO, Lafayette, CO, Longmont, CO. Contact our team to confirm appointment availability in your area.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-bluestone-landscape-hardscape-1c3cec39.vercel.app",
+        "name": "Bluestone Landscape & Hardscape",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Landscape design in boulder: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today."
+      }
+    ],
+    "metaTitle": "Landscape design in boulder | Bluestone Landscape &...",
+    "keywordDensity": 14.71,
+    "primaryKeyword": "landscape design in boulder",
+    "metaDescription": "Landscape design in boulder: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-11T00:10:51.047Z"
+}

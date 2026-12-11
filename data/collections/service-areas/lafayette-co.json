@@ -1,0 +1,287 @@
+{
+  "id": "80c57bb1-0a71-4ddb-b4c4-537edc905f02",
+  "title": "Lafayette, CO",
+  "slug": "lafayette-co",
+  "primaryKeyword": "landscape design in lafayette",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Request a Design Consultation in Lafayette",
+      "buttonLink": "/contact?service=Landscape%20Design%20in%20Lafayette",
+      "buttonText": "Request a Design Consultation",
+      "description": "Ready to transform your Lafayette yard with flagstone, xeriscape, and lighting built for the Front Range? Schedule your on-site consultation with Bluestone Landscape & Hardscape today."
+    },
+    "faqs": [
+      {
+        "answer": "Costs vary with scope. Design consultations are affordable and credited toward installation in many cases. Flagstone patios, retaining walls, and full xeriscape conversions each carry different price ranges, which is why we provide a written, itemized proposal after the on-site visit so you know exact numbers before committing.",
+        "question": "What does landscape design in Lafayette typically cost?"
+      },
+      {
+        "answer": "Walls over a certain height, generally around four feet, may require permits and engineering in Lafayette and Boulder County. We handle the code review as part of the design process and will flag any permitting requirements before construction begins, so there are no surprises mid-project.",
+        "question": "Do I need a permit for a retaining wall in Lafayette?"
+      },
+      {
+        "answer": "Design work can happen any time of year, and winter design phases are ideal for securing spring build slots. Hardscape installs run best from spring through fall, while fall is excellent for planting and irrigation work because cooler weather helps new plants establish strong roots.",
+        "question": "When is the best time to start a landscape project in Lafayette?"
+      },
+      {
+        "answer": "Yes. We regularly retrofit spray zones to drip irrigation in Lafayette, which reduces water waste, limits overspray on hardscape, and delivers water directly to root zones. It pairs especially well with xeriscape conversions and often qualifies for water provider rebate programs.",
+        "question": "Can you convert my existing sprinkler system to drip irrigation?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Landscape%20Design%20in%20Lafayette",
+      "ctaText": "Request a Design Consultation",
+      "headline": "Landscape Design in Lafayette",
+      "subheadline": "Bluestone Landscape & Hardscape brings flagstone patios, retaining walls, and xeriscape planting to Lafayette homes. Thoughtful design, durable builds, and Front Range know-how in every project."
+    },
+    "slots": {
+      "internal_links": "Explore all of our <a href='/service-areas'>service areas</a>, or see how we serve neighbors in <a href='/service-areas/longmont-co'>Longmont, CO</a>. Ready to start? <a href='/contact'>Contact us</a> to request a design consultation."
+    },
+    "excerpt": "Bluestone Landscape & Hardscape brings flagstone patios, retaining walls, and xeriscape planting to Lafayette homes. Thoughtful design, durable builds, and Fron",
+    "process": {
+      "steps": [
+        {
+          "title": "On-Site Consultation",
+          "stepNumber": 1,
+          "description": "We walk your Lafayette property to assess soil, drainage, sun exposure, and how you want to use the space, then discuss goals, style, and budget."
+        },
+        {
+          "title": "Design and Proposal",
+          "stepNumber": 2,
+          "description": "You receive a scaled design plan covering hardscape, planting, irrigation, and lighting, along with a written proposal detailing scope, materials, and transparent pricing."
+        },
+        {
+          "title": "Installation and Walkthrough",
+          "stepNumber": 3,
+          "description": "Our in-house crew builds the project end to end, then we walk the finished space together, review care guidance, and confirm every detail meets the plan."
+        }
+      ],
+      "headline": "How We Design and Build Lafayette Landscapes"
+    },
+    "features": [
+      {
+        "title": "Front Range Native Design",
+        "description": "Every Lafayette plan is built around clay soils, high-altitude sun, and low precipitation, using drought-adapted plants and materials proven to survive Colorado winters."
+      },
+      {
+        "title": "Stone Hardscape Craftsmanship",
+        "description": "Flagstone patios and segmental retaining walls installed on engineered bases with proper drainage, built by our own crew to handle decades of freeze-thaw."
+      },
+      {
+        "title": "Water-Smart Irrigation",
+        "description": "Drip irrigation zones and xeriscape planting that dramatically cut outdoor water use while keeping beds colorful through Lafayette's dry summer months."
+      }
+    ],
+    "overview": [
+      "Landscape design in Lafayette calls for a team that understands Front Range conditions: heavy clay soils, intense sun at 5,000 feet, hail, and wide seasonal temperature swings. Bluestone Landscape & Hardscape designs and builds residential outdoor spaces that work with these realities, from flagstone patios that handle freeze-thaw cycles to xeriscape planting beds that stay beautiful through dry summers and watering restrictions.",
+      "Our Lafayette process starts with an on-site consultation where we evaluate drainage, sun exposure, existing plantings, and how your family actually uses the yard. From there we develop a scaled design plan covering hardscape layout, plant palettes, irrigation zones, and lighting, so you can see the full scope and investment before any work begins.",
+      "Every installation is handled by our own crew, not subcontracted out. That means consistent craftsmanship on retaining walls, drip irrigation runs, and outdoor lighting, plus a single point of accountability from design approval through final walkthrough. Lafayette homeowners get outdoor spaces built to last decades, not seasons."
+    ],
+    "sections": [
+      {
+        "id": "local-context",
+        "stats": [
+          {
+            "label": "Average annual precipitation planned for",
+            "value": "15 in."
+          },
+          {
+            "label": "Elevation-specific plant and material selection",
+            "value": "5,000+ ft"
+          },
+          {
+            "label": "In-house installation crews",
+            "value": "100%"
+          }
+        ],
+        "bullets": [
+          "Clay soil amendment and grading built into every plan",
+          "Plant palettes selected for Zone 5b Front Range hardiness",
+          "Designs aligned with Lafayette seasonal watering guidelines",
+          "Drainage solutions for snowmelt and summer storm runoff"
+        ],
+        "eyebrow": "Lafayette Conditions",
+        "heading": "Why Landscape Design in Lafayette Demands Local Expertise",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Lafayette sits in the transition zone between Boulder's foothills and the Denver metro plains, and its yards reflect that mix: compacted clay soil that sheds water, south-facing exposure that scorches turf, and mature tree canopies that create tricky dry-shade pockets. Generic landscape plans imported from wetter climates routinely fail here within two seasons.",
+          "Our designs account for Lafayette's average annual precipitation of roughly 15 inches and the city's seasonal watering schedules. We specify native and drought-adapted plants, amend soil with organic matter before any planting, and grade hardscape to move snowmelt and storm runoff away from foundations. The result is a landscape that thrives on less water and less maintenance year after year."
+        ]
+      },
+      {
+        "id": "scope",
+        "table": {
+          "rows": [
+            [
+              "Flagstone patio",
+              "1–2 weeks",
+              "Outdoor dining and entertaining"
+            ],
+            [
+              "Retaining wall",
+              "1–3 weeks",
+              "Sloped lots and terracing"
+            ],
+            [
+              "Xeriscape + drip irrigation",
+              "1–2 weeks",
+              "Water savings and low upkeep"
+            ],
+            [
+              "Outdoor lighting",
+              "2–4 days",
+              "Evening use and curb appeal"
+            ]
+          ],
+          "headers": [
+            "Service",
+            "Typical Timeline",
+            "Best For"
+          ]
+        },
+        "bullets": [
+          "Flagstone patios, walkways, and stone steps",
+          "Segmental retaining walls with engineered drainage",
+          "Xeriscape planting and drip irrigation conversion",
+          "Low-voltage outdoor lighting design and installation"
+        ],
+        "eyebrow": "What We Build",
+        "heading": "Full-Scope Design and Installation for Lafayette Homes",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Bluestone handles the complete outdoor living package for Lafayette properties. Flagstone patios and walkways are set on properly compacted bases engineered for Colorado freeze-thaw. Segmental retaining walls tame sloped lots and create usable terraced space, built with geogrid reinforcement and drainage rock so they hold for the long haul.",
+          "On the softscape side, we design xeriscape planting beds layered for four-season interest, install drip irrigation zones that cut water use dramatically compared to spray systems, and run low-voltage outdoor lighting that extends evening use of patios and highlights stone and stonework textures. One design, one crew, one coordinated build."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "Typical outdoor water savings with xeriscape",
+            "value": "50%+"
+          },
+          {
+            "label": "Expected lifespan of properly built stone hardscape",
+            "value": "Decades"
+          },
+          {
+            "label": "Single accountable team from design to walkthrough",
+            "value": "1 crew"
+          }
+        ],
+        "bullets": [
+          "Xeriscape conversions can reduce outdoor water use by 50%+",
+          "Drip irrigation minimizes evaporation loss and weed pressure",
+          "Patios and walls add usable living space and resale appeal",
+          "Lighting extends usable hours of your outdoor investment"
+        ],
+        "eyebrow": "Measurable Value",
+        "heading": "What Lafayette Homeowners Gain From a Designed Landscape",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "A professionally designed and installed landscape does more than look good on day one. Xeriscape conversions in Front Range communities routinely cut outdoor water use by 50 percent or more, which shows up directly on Lafayette water bills during the June-through-September irrigation season. Drip irrigation delivers that savings precisely, watering root zones instead of evaporating off pavement.",
+          "Hardscape adds functional square footage and resale value. A well-built flagstone patio effectively adds an outdoor room, and segmental retaining walls turn unusable slopes into level, plantable terraces. Because we design everything together, hardscape, planting, irrigation, and lighting, the finished space feels cohesive and performs as one system rather than a collection of add-ons."
+        ]
+      },
+      {
+        "id": "scheduling",
+        "bullets": [
+          "Year-round design consultations across Lafayette",
+          "Written proposals with transparent pricing within about a week",
+          "Typical design-to-installation window of 4–8 weeks",
+          "Fall planting and irrigation installs strongly recommended"
+        ],
+        "eyebrow": "Booking Details",
+        "heading": "Scheduling Landscape Design Work in Lafayette",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "We serve Lafayette homeowners throughout the year, with design consultations available in every season. Spring and early summer fill quickly for patio and wall construction, so we recommend booking design work in late winter to secure a build slot. Fall is an excellent window for planting and irrigation work, with cooler temperatures that help new plants establish.",
+          "Consultations typically take 45 to 60 minutes on site. After the visit, you receive a written design proposal with scope, materials, and transparent pricing, usually within a week. Most Lafayette projects move from signed proposal to completed installation within four to eight weeks depending on scope and season."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Boulder, CO",
+      "Louisville, CO",
+      "Lafayette, CO",
+      "Longmont, CO"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Landscape Design in Lafayette",
+    "firstH2": "Explore Landscape Design In Lafayette",
+    "schemas": [
+      {
+        "url": "https://wlr-bluestone-landscape-hardscape-1c3cec39.vercel.app/service-areas/lafayette-co",
+        "name": "Landscape Design in Lafayette",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Bluestone Landscape & Hardscape",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover landscape design in lafayette with Bluestone Landscape & Hardscape. Delivering dependable quality and verified care in Boulder. Call us now.",
+        "serviceType": "landscape design in lafayette"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What does landscape design in Lafayette typically cost?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Costs vary with scope. Design consultations are affordable and credited toward installation in many cases. Flagstone patios, retaining walls, and full xeriscape conversions each carry different price ranges, which is why we provide a written, itemized proposal after the on-site visit so you know exact numbers before committing.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do I need a permit for a retaining wall in Lafayette?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Walls over a certain height, generally around four feet, may require permits and engineering in Lafayette and Boulder County. We handle the code review as part of the design process and will flag any permitting requirements before construction begins, so there are no surprises mid-project.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "When is the best time to start a landscape project in Lafayette?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Design work can happen any time of year, and winter design phases are ideal for securing spring build slots. Hardscape installs run best from spring through fall, while fall is excellent for planting and irrigation work because cooler weather helps new plants establish strong roots.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can you convert my existing sprinkler system to drip irrigation?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We regularly retrofit spray zones to drip irrigation in Lafayette, which reduces water waste, limits overspray on hardscape, and delivers water directly to root zones. It pairs especially well with xeriscape conversions and often qualifies for water provider rebate programs.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-bluestone-landscape-hardscape-1c3cec39.vercel.app",
+        "name": "Bluestone Landscape & Hardscape",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover landscape design in lafayette with Bluestone Landscape & Hardscape. Delivering dependable quality and verified care in Boulder. Call us now."
+      }
+    ],
+    "metaTitle": "Landscape Design In Lafayette by Bluestone - Guide |...",
+    "keywordDensity": 1.18,
+    "primaryKeyword": "landscape design in lafayette",
+    "metaDescription": "Discover landscape design in lafayette with Bluestone Landscape & Hardscape. Delivering dependable quality and verified care in Boulder. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-11T00:11:00.425Z"
+}
